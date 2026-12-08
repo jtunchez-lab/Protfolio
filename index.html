@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Developer portfolio">
+  <title>[Your Name] | Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home">[YOUR NAME]</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <p class="eyebrow">DEVELOPER PORTFOLIO</p>
+      <h1>Hi, I'm <span>[Your Name]</span>.</h1>
+      <h2>I build <span class="accent">[what you create]</span>.</h2>
+      <p class="intro">[Write a short introduction about yourself and the kind of development work you enjoy.]</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#projects">View my work</a>
+        <a class="button secondary" href="#contact">Contact me</a>
+      </div>
+      <p class="hero-note">Currently learning: <strong>[Technology or skill]</strong></p>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading"><p class="eyebrow">A LITTLE ABOUT ME</p><h2>About <span class="accent">me</span></h2></div>
+      <div class="about-card">
+        <p>[Introduce yourself. Explain what got you interested in programming, what you enjoy building, and what opportunities you are looking for.]</p>
+        <p>[Mention your experience with Roblox Studio, Luau, or other tools if relevant.]</p>
+      </div>
+    </section>
+
+
+
+    <section class="section" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">SELECTED WORK</p><h2>My <span class="accent">projects</span></h2>
+        <p class="section-description">Show your best work. Explain what each project does and what you personally built.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-top"><span>01</span><span>[Project type]</span></div><h3>[Project name]</h3><p>[Explain the project, its features, and what you created.]</p><div class="tags"><span>[Technology]</span><span>[Skill]</span></div><a class="project-link" href="#">View project ↗</a></article>
+        <article class="project-card"><div class="project-top"><span>02</span><span>[Project type]</span></div><h3>[Project name]</h3><p>[Describe another project and explain your contribution.]</p><div class="tags"><span>[Technology]</span><span>[Skill]</span></div><a class="project-link" href="#">View project ↗</a></article>
+        <article class="project-card"><div class="project-top"><span>03</span><span>[Project type]</span></div><h3>[Project name]</h3><p>[Describe a third project and a technical challenge you solved.]</p><div class="tags"><span>[Technology]</span><span>[Skill]</span></div><a class="project-link" href="#">View project ↗</a></article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-heading"><p class="eyebrow">GET IN TOUCH</p><h2>Let's <span class="accent">connect</span>.</h2></div>
+      <p>[Write a short sentence about the types of projects or opportunities you are open to.]</p>
+      <div class="contact-links">
+        <a href="mailto:you@example.com">Email ↗</a>
+        <a href="https://github.com/your-username" target="_blank" rel="noreferrer">GitHub ↗</a>
+        <a href="#">[Other link] ↗</a>
+      </div>
+    </section>
+  </main>
+  <footer><span>© <span id="year"></span> [Your Name]</span><span>Built with HTML, CSS & JavaScript.</span></footer>
+</body>
+</html>
