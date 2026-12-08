@@ -13,11 +13,3 @@ A clean, responsive portfolio starter for GitHub Pages.
 3. Replace example project links (`href="#"`) with links to demos or repositories.
 4. Update your email and GitHub username in the Contact section.
 
-## Publish with GitHub Pages
-1. Create a repository. For a personal site, name it `your-username.github.io`.
-2. Upload all four files to the repository's root.
-3. Open **Settings → Pages**.
-4. Choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-5. Wait for GitHub Pages to publish your site.
-
-This is a static site and does not need a backend or build tools.
